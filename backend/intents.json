@@ -1,0 +1,24 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hello", "Hey", "How are you"],
+      "responses": ["Hello! How can I help you today?"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "Goodbye", "See you later"],
+      "responses": ["Goodbye!"]
+    },
+    {
+      "tag": "weather",
+      "patterns": ["What's the weather like?", "Weather today"],
+      "responses": ["I can't check the weather, but I'm sure it's lovely!"]
+    },
+    {
+      "tag": "default",
+      "patterns": [],
+      "responses": ["I'm sorry, I don't understand that.", "Can you please rephrase?"]
+    }
+  ]
+}
